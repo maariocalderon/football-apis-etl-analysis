@@ -112,7 +112,7 @@ The complete collaborative assignment includes:
 - Statistical visualizations.
 - Discussion of potential applications in football organizations.
 
-**[View technical report](docs/Actividad%20colaborativa%20M2%202.pdf)**
+**[View technical report](docs/Actividad%20colaborativa%20M2.pdf)**
 
 ## Technologies & Tools
 
